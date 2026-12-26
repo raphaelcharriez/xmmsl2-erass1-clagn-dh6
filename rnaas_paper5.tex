@@ -1,0 +1,65 @@
+\documentclass[RNAAS]{aastex631}
+
+\usepackage{amsmath}
+
+\shorttitle{Contrasting Extreme AGN X-Ray Drops in XMMSL2 to eRASS1}
+\shortauthors{Charriez}
+
+\begin{document}
+
+\title{Contrasting Extreme AGN X-Ray State Transitions in \texttt{XMMSL2} $\rightarrow$ \texttt{eRASS1}: Intrinsic Accretion Fades in \texttt{IRAS 04493-6441} and \texttt{2MASX J04574068-5030583} vs.\ X-Ray Quenching at Mid-IR/Optical Peak in \texttt{HE 1106-2321}}
+
+\author{Raphael Charriez}
+\affiliation{Independent Researcher}
+
+\begin{abstract}
+We report three undocumented extreme ($\ge 25\times\text{--}>60\times$) soft X-ray AGN drops from a blind Western-hemisphere cross-match of \textit{XMM-Newton} Slew (\texttt{XMMSL2c}; 2002--2014) against \textit{SRG/eROSITA} (\texttt{eRASS1}; 2020), blindly recovering \texttt{XMMSL1 J0740-85} and \texttt{NGC 3599}. Pairing 14-yr \textit{AllWISE}/\textit{NEOWISE-R} mid-IR and \textit{ZTF} optical light curves separates two physical mechanisms. Coronal-line Seyfert \texttt{IRAS 04493-6441} ($z=0.060$) dropped $48\times$ in X-rays alongside a synchronized $>80\sigma$ monotonic mid-IR fade ($\Delta W1=+0.34$, $\Delta W2=+0.33\,\mathrm{mag}$) bottoming out at the exact \texttt{eRASS1} epoch (2019 Dec 18), while \texttt{2MASX J04574068-5030583} ($z=0.0894$) decayed $25\times$ across \texttt{XMMSL2}, \textit{Swift} \texttt{2SXPS}, and \texttt{eRASS1} with $>12\sigma$ torus cooling---both intrinsic accretion declines. Conversely, edge-on Seyfert~1.2 \texttt{HE 1106-2321} ($z=0.082$) vanished $>60\times$ in \texttt{eRASS1} while its mid-IR torus ($W2=9.09$) and unobscured blue \textit{ZTF} nucleus ($g=14.70$, $g-r=+0.32$) peaked, indicating dust-free BLR obscuration or coronal quenching.
+\end{abstract}
+
+\keywords{Active galactic nuclei (16) --- X-ray active galactic nuclei (2035) --- Seyfert galaxies (1447) --- Supermassive black holes (1663) --- Time domain astronomy (2109)}
+
+\section{Introduction}
+Large-amplitude ($\ge 20\times$) X-ray drops in active galactic nuclei (AGN) arise from two fundamentally different physical processes: intrinsic accretion-rate shut-offs (changing-look AGN; \citealt{Ricci2023}) versus line-of-sight obscuration or X-ray coronal quenching at high accretion rate (e.g., X-ray-weak Seyfert~1s; \citealt{Miniutti2012,Ricci2020}). Because hot-dust torus emission at $3.4\text{--}4.6\,\mu\mathrm{m}$ reprocesses the isotropic $4\pi$ ultraviolet accretion luminosity, pairing multi-decade X-ray surveys with 14-year \textit{WISE}/\textit{NEOWISE-R} light curves cleanly breaks this degeneracy.
+
+\section{All-Sky XMMSL2 $\rightarrow$ eRASS1 Search and Controls}
+We queried the clean \textit{XMM-Newton} Slew Survey (\texttt{XMMSL2c}; \citealt{Saxton2008}) across the Western Galactic Hemisphere ($180.5^\circ\le l\le 359.5^\circ$, $|b|\ge 20^\circ$) for bright, point-like soft detections ($F_{0.2\text{--}2}\ge 2.0\times 10^{-12}\,\mathrm{erg\,s^{-1}\,cm^{-2}}$, \texttt{DetMLB6}$\ge 20$, \texttt{ExtB6}$\le 2$), yielding 1,133 unique sources after $25''$ deduplication. Cross-matching each source within $35''$ against \textit{SRG/eROSITA} \texttt{eRASS1} \citep{Merloni2024} isolated 83 sources that dropped $\ge 18\times$ or vanished below the $\sim 5\times 10^{-14}\,\mathrm{erg\,s^{-1}\,cm^{-2}}$ \texttt{eRASS1} sensitivity. Blind positive controls immediately passed: the search recovered known tidal disruption events \texttt{XMMSL1 J0740-85} \citep{Saxton2017}, \texttt{NGC 3599} \citep{Esquej2008}, and \texttt{XMMSL1 J0630-60}.
+
+Automated multi-wavelength vetting against Gaia DR3, CatWISE2020 (\dataset[10.26131/IRSA551]{https://doi.org/10.26131/IRSA551}), 2MASS (\dataset[10.26131/IRSA2]{https://doi.org/10.26131/IRSA2}), SIMBAD, NED (\dataset[10.26132/NED1]{https://doi.org/10.26132/NED1}), and DESI Legacy DR10 \citep{Dey2019} excluded Magellanic Cloud sources, Galactic stars, proper-motion M-dwarfs, cataclysmic variables, and extended clusters (e.g., \texttt{2CXO J113250.6+142829X}), while visual inspection eliminated optical-loading artifacts. Three bright, spectroscopically confirmed extragalactic AGN stood out with clean multi-epoch \textit{AllWISE}/\textit{NEOWISE-R} (\dataset[10.26131/IRSA144]{https://doi.org/10.26131/IRSA144}) light curves (Table~\ref{tab:dh6}; Figure~\ref{fig:dh6}).
+
+\section{Intrinsic Accretion Fades vs.\ X-Ray Quenching at MIR Peak}
+\textbf{1. \texttt{IRAS 04493-6441} (\texttt{XMMSL2 J044941.3-643625} / \texttt{1eRASS J044940.8-643623}):}
+A luminous coronal-line Seyfert~1/starburst galaxy at $z=0.060$ ($d_L=269\,\mathrm{Mpc}$; \citealt{Lipari1991}) with no prior reports of an X-ray/MIR shut-off. Detected in \texttt{XMMSL2} on 2012 October 14 at $F_{0.2\text{--}2}=3.27\times 10^{-12}\,\mathrm{erg\,s^{-1}\,cm^{-2}}$ (\texttt{DetMLB6}$=43.3$, $L_X=2.8\times 10^{43}\,\mathrm{erg\,s^{-1}}$), it plunged $48\times$ by \texttt{eRASS1} on 2019 December 18 ($F_{0.2\text{--}2.3}=(6.82\pm 0.90)\times 10^{-14}\,\mathrm{erg\,s^{-1}\,cm^{-2}}$, $65.6$ net counts in $896\,\mathrm{s}$, \texttt{DetLike0}$=118.5$, $L_X=5.9\times 10^{41}\,\mathrm{erg\,s^{-1}}$; Figure~\ref{fig:dh6}a). Its \texttt{eRASS1} low-state spectrum remains unabsorbed and soft ($F_{0.2\text{--}0.5}=2.00\times 10^{-14}$, $F_{0.5\text{--}1}=2.51\times 10^{-14}$, $F_{1\text{--}2}=1.99\times 10^{-14}$, $F_{2.3\text{--}5}=0$). Across 24 \textit{AllWISE}+\textit{NEOWISE-R} visits (2010--2024.5), both MIR bands faded monotonically at $>80\sigma$ from $W1=11.285\pm 0.006$, $W2=10.240\pm 0.004$ (2010) to an exact minimum of $W1=11.623\pm 0.004$, $W2=10.571\pm 0.003$ in 2019.93---coinciding to the month with \texttt{eRASS1}---with $W1-W2$ cooling from $+1.07$ to $+0.95$ through 2024.5 (Figure~\ref{fig:dh6}d).
+
+\textbf{2. \texttt{2MASX J04574068-5030583} (\texttt{XMMSL2 J045740.2-503056} / \texttt{1eRASS J045740.5-503101}):}
+A massive early-type/tidal-tail galaxy at $z_{\mathrm{spec}}=0.0894$ ($d_L=408\,\mathrm{Mpc}$, Legacy \texttt{DEV}, $p_{\mathrm{star}}=0.001$). Three X-ray missions track a monotonic $25\times$ decay: \texttt{XMMSL2} (2002 August 14; $F_{0.2\text{--}2}=3.12\times 10^{-12}$, $L_X=6.2\times 10^{43}\,\mathrm{erg\,s^{-1}}$) $\rightarrow$ \textit{Swift} \texttt{2SXPS J045740.6-503057} (2010--2013; $4.15\times 10^{-13}$) $\rightarrow$ \texttt{eRASS1} (2020; $(1.26\pm 0.19)\times 10^{-13}$, \texttt{DetLike0}$=104.3$; Figure~\ref{fig:dh6}b). Simultaneously, 23 \textit{AllWISE}+\textit{NEOWISE-R} epochs show a $>12\sigma$ torus fade ($\Delta W2=+0.33\,\mathrm{mag}$, $12.388\pm 0.007\rightarrow 12.718\pm 0.025$) and color cooling ($W1-W2:+0.44\rightarrow +0.30$; Figure~\ref{fig:dh6}e), confirming an intrinsic 18-year accretion decline.
+
+\textbf{3. \texttt{HE 1106-2321} (\texttt{XMMSL2 J110853.1-233812} / \texttt{ZTF19aaqzyfi}):}
+An edge-on spiral Seyfert~1.2 at $z=0.0815$ ($d_L=371\,\mathrm{Mpc}$; \citealt{Wisotzki2000}) showing the exact opposite multi-wavelength signature. Bright in \texttt{XMMSL2} on 2004 December 10 ($F_{0.2\text{--}2}=2.68\times 10^{-12}\,\mathrm{erg\,s^{-1}\,cm^{-2}}$, $18.1$ net counts, \texttt{DetMLB6}$=94.2$, $L_X=4.4\times 10^{43}\,\mathrm{erg\,s^{-1}}$), it vanished completely from both soft ($0.2\text{--}2.3\,\mathrm{keV}$) and hard ($2.3\text{--}5\,\mathrm{keV}$) \texttt{eRASS1} catalogs ($F<4.5\times 10^{-14}\,\mathrm{erg\,s^{-1}\,cm^{-2}}$, a $>60\times$ drop; verified by \texttt{1eRASS J110849.5-233447} detected $3.5'$ away at $4.58\times 10^{-14}$; Figure~\ref{fig:dh6}c). Yet across 24 \textit{AllWISE}+\textit{NEOWISE-R} epochs, its MIR torus brightened by $-0.35\,\mathrm{mag}$ from 2010 ($W1=10.42$, $W2=9.35$) to peak right across 2018--2020 ($W1=10.05$, $W2=9.09$) before fading back through 2024.4 ($W1=10.36$, $W2=9.30$). Moreover, 284 \textit{ZTF} detections via ALeRCE (\dataset[10.26131/IRSA598]{https://doi.org/10.26131/IRSA598}; 2019--2026) confirm a bright, unobscured blue optical nucleus peaking in 2019--2021 ($g=14.70$, $r=14.37$, $g-r=+0.32$) and fading in lockstep with \textit{NEOWISE} to 2024 ($g=15.08$, $r=14.67$) before rebounding in 2025--2026 (Figure~\ref{fig:dh6}f).
+
+The combination of $>60\times$ X-ray disappearance with simultaneously peaking blue optical and hot-dust MIR emission rules out both an intrinsic accretion shut-off and a dusty torus eclipse. \texttt{HE 1106-2321} instead represents a rare, extreme X-ray-weak state driven by either dust-free Compton-thick broad-line-region obscuration along its edge-on sightline or intrinsic X-ray coronal quenching, making it a prime target for hard X-ray (\textit{NuSTAR}/\textit{XMM-Newton}) follow-up. Reproducible code and verified data are archived on GitHub\footnote{\url{https://github.com/raphaelcharriez/xmmsl2-erass1-clagn-dh6}}.
+
+\begin{deluxetable*}{lcccccc}
+\tablecaption{Three Contrasting \texttt{XMMSL2} $\rightarrow$ \texttt{eRASS1} Extragalactic AGN State Transitions\label{tab:dh6}}
+\tablehead{
+\colhead{AGN (\texttt{XMMSL2})} & \colhead{$z$} & \colhead{$F_{\mathrm{XMMSL2}}$ / Date} & \colhead{$F_{\mathrm{eRASS1}}$} & \colhead{X-Ray Drop} & \colhead{14-Yr \textit{WISE} $\Delta W2$ (2010$\rightarrow$2020)} & \colhead{Physical Mechanism}
+}
+\startdata
+\texttt{IRAS 04493-6441} (\texttt{J044941.3-643625}) & 0.060 & $3.27\times 10^{-12}$ / 2012-10-14 & $6.82\times 10^{-14}$ & $48\times$ & $+0.33\,\mathrm{mag}$ fade ($>80\sigma$, min at \texttt{eRASS1}) & Intrinsic accretion fade \\
+\texttt{2MASX J04574068} (\texttt{J045740.2-503056}) & 0.0894 & $3.12\times 10^{-12}$ / 2002-08-14 & $1.26\times 10^{-13}$ & $25\times$ & $+0.33\,\mathrm{mag}$ fade ($>12\sigma$, 3-mission decay) & Intrinsic accretion fade \\
+\texttt{HE 1106-2321} (\texttt{J110853.1-233812}) & 0.0815 & $2.68\times 10^{-12}$ / 2004-12-10 & $<4.5\times 10^{-14}$ & $>60\times$ & $-0.26\,\mathrm{mag}$ \textbf{peak} (+ blue \textit{ZTF} $g=14.70$) & Dust-free BLR eclipse / quenching \\
+\enddata
+\end{deluxetable*}
+
+\begin{figure*}[ht!]
+\centering
+\includegraphics[width=0.98\textwidth]{fig1_dh6_clagn_contrast.png}
+\caption{Top: Soft X-ray evolution ($0.2\text{--}2.3\,\mathrm{keV}$) with $44''$ Legacy DR10 host cutouts for (a) \texttt{IRAS 04493-6441} ($48\times$ drop), (b) \texttt{2MASX J04574068-5030583} ($25\times$ three-mission decay via \textit{Swift} \texttt{2SXPS}), and (c) edge-on Seyfert~1.2 \texttt{HE 1106-2321} ($>60\times$ disappearance in \texttt{eRASS1}). Bottom: 14-year \textit{AllWISE}+\textit{NEOWISE-R} MIR light curves showing (d, e) synchronized intrinsic dust-torus fades in \texttt{IRAS 04493-6441} and \texttt{2MASX J04574068-5030583} vs.\ (f) simultaneous MIR torus peak and unobscured blue \textit{ZTF} optical activity (right axis) during the 2020 \texttt{eRASS1} X-ray disappearance of \texttt{HE 1106-2321}.\label{fig:dh6}}
+\end{figure*}
+
+\acknowledgments
+This work used public archival data from ESA \textit{XMM-Newton}, \textit{SRG/eROSITA}, NASA \textit{Swift}, NASA/IPAC \textit{WISE}/\textit{NEOWISE}, \textit{ZTF}/ALeRCE, and the DESI Legacy Imaging Surveys. AI coding and analysis assistance (Antigravity CLI with Gemini) was used for pipeline development, archival cross-matching, and manuscript preparation; all measurements and figures were directly verified against archival data products.
+
+\bibliography{rnaas_paper5}{}
+\bibliographystyle{aasjournal}
+
+\end{document}
